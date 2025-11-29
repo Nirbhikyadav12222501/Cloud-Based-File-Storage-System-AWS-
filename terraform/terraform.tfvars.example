@@ -1,0 +1,6 @@
+aws_region = "us-east-1"
+project_name = "cloud-file-storage"
+# vpc_id = ""  # leave blank to create a VPC
+db_username = "dbuser"
+# db_password = "REPLACE_ME_DB_PASSWORD"   # set this via secrets / CI - do not commit
+allowed_cidr = "0.0.0.0/0"
